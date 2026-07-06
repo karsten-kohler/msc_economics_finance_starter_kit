@@ -1,0 +1,11 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "MSc Economics & Finance Starter Kit"
+
+format:
+  html:
+    toc: true
+    number-sections: false
