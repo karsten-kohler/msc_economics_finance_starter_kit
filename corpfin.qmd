@@ -1,4 +1,4 @@
-# Corporate Finance
+# LUBS5004 Corporate Finance
 Students should be familiar with:
 
 - Discounting.

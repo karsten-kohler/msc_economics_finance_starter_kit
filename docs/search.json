@@ -1355,9 +1355,9 @@
   {
     "objectID": "corpfin.html",
     "href": "corpfin.html",
-    "title": "Corporate Finance",
+    "title": "LUBS5004 Corporate Finance",
     "section": "",
-    "text": "Corporate Finance\nStudents should be familiar with:\n\nDiscounting.\nCompounding.\nPresent value calculations.\n\nThese topics are covered within the mathematics and statistics topics listed here.",
+    "text": "LUBS5004 Corporate Finance\nStudents should be familiar with:\n\nDiscounting.\nCompounding.\nPresent value calculations.\n\nThese topics are covered within the mathematics and statistics topics listed here.",
     "crumbs": [
       "Corporate Finance"
     ]
@@ -1963,8 +1963,7 @@
     "section": "",
     "text": "LUBS5134 Econometrics and LUBS5108 Applied Econometrics\nStudents are expected to have covered the mathematics and statistics topics listed here.\nIn addition, students should be familiar with:\n\nLinear regression.\nProperties of Ordinary Least Squares (OLS).\nInterpretation of regression coefficients.\nStatistical significance.\nMeasures of fit.\n\nPlease complete the Statistics & Econometrics Quiz to check your knowledge and identify any gaps that require further study.\nRecommended Reading:\n\nWooldridge (2024), appendices: mathematical and statistical foundations.\nWooldridge (2024), chaps. 1-4: core undergraduate econometrics material.\n\n\n\n\n\n\nReferences\n\nWooldridge, Jeffrey M. 2024. Introductory Econometrics: A Modern Approach. Cengage. https://cbpbu.ac.in/userfiles/file/2020/STUDY_MAT/ECO/2.pdf.",
     "crumbs": [
-      "Econometrics",
-      "Overview"
+      "Econometrics"
     ]
   },
   {
