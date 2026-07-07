@@ -1,0 +1,10 @@
+# Corporate Finance
+Students should be familiar with:
+
+- Discounting.
+- Compounding.
+- Present value calculations.
+
+These topics are covered within the mathematics and statistics topics listed [here](maths_stats.qmd).
+
+

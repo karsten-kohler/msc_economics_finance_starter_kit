@@ -5,7 +5,52 @@ project:
 website:
   title: "MSc Economics & Finance Starter Kit"
 
+  sidebar:
+    style: docked
+    search: true
+    contents:
+      - href: index.qmd
+        text: Home
+
+      - section: "Mathematics & Statistics"
+        href: maths_stats.qmd
+        contents:
+          - href: maths-quiz.qmd
+            text: Maths Quiz
+
+      - section: "Macroeconomics"
+        href: macro.qmd
+        contents:
+          - href: macro-quiz.qmd
+            text: Macro Quiz
+
+      - section: "Microeconomics"
+        href: micro.qmd
+        contents:
+          - href: micro-quiz.qmd
+            text: Micro Quiz
+
+      - section: "Econometrics"
+        href: metrix.qmd
+        contents:
+          - href: stats-quiz.qmd
+            text: Econometrics Quiz
+
+      - href: corpfin.qmd
+        text: Corporate Finance
+  
 format:
   html:
+    theme: cosmo
     toc: true
+    toc-depth: 3
     number-sections: false
+    fig-align: center
+    embed-resources: true
+    smooth-scroll: true
+
+bibliography: starter_kit.bib
+
+execute:
+  freeze: auto
+    
